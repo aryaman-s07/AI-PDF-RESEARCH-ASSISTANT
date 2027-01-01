@@ -1,0 +1,9 @@
+.env
+__pychache__/
+*.pyc
+venv/
+.venv/
+faiss_index.bin
+chunks.pkl
+uploaded_pdf
+sample.pdf
